@@ -4,7 +4,7 @@ export const catalog = {
     blurb: '价值投资者，主要写生物医药公司与行业，并维护公开的学习与动态网站。',
     xueqiu: {
       handle: 'ApexStride',
-      url: 'https://xueqiu.com/u/2693678800',
+      url: 'https://www.xueqiu.com/u/1449994841',
     },
   },
   sites: [
