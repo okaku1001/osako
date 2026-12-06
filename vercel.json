@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/((?!llms\\.txt|index\\.md|avatar\\.jpg|favicon\\.svg|icons\\.svg|assets/).*)", "destination": "/index.html" }
+  ]
+}

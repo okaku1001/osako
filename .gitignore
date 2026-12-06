@@ -1,0 +1,21 @@
+logs
+*.log
+npm-debug.log*
+node_modules
+dist
+dist-ssr
+*.local
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+.vercel
+.env
+.env.*
+
+# local-only / not for public repo
+content/
+refs/
+screenshots/
+scripts/shot.mjs
+scripts/prepare-content.mjs

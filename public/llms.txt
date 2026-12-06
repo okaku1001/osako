@@ -1,0 +1,12 @@
+# osako
+
+> osako — 价值投资者，主要写生物医药公司与行业，并维护公开的学习与动态网站。
+
+- Name: osako
+- Xueqiu (outbound): ApexStride — https://xueqiu.com/u/2693678800
+- Sites:
+  - 管线动态 — https://okaku1001.github.io/io2-adc-tracker/
+  - 纳瓦尔与 Dan Koe — https://okaku1001.github.io/dankoe-zh/
+- This homepage does not mirror Xueqiu articles or shorts.
+- Pages: / · /llms.txt · /index.md
+- UI: Liquid Glass (MIT) by Bilal Gürşen — https://github.com/bilalgursen/liquid-glass
