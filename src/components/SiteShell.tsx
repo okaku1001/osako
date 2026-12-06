@@ -28,6 +28,7 @@ export function SiteShell() {
             href="https://github.com/bilalgursen/liquid-glass"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="Bilal Gürşen（新窗口）"
           >
             Bilal Gürşen
           </a>

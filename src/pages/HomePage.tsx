@@ -18,7 +18,7 @@ export function HomePage() {
 
       <section
         aria-label="舞台"
-        className="relative overflow-hidden rounded-[1.75rem] border border-hairline bg-stage shadow-[inset_0_1px_0_rgb(255_255_255/0.75)] sm:rounded-[2rem]"
+        className="stage-settle relative overflow-hidden rounded-[1.75rem] border border-hairline bg-stage shadow-[inset_0_1px_0_rgb(255_255_255/0.75)] sm:rounded-[2rem]"
       >
         <div className="relative min-h-[30rem] sm:min-h-[34rem]">
           <div aria-hidden className="stage-grid absolute inset-0" />

@@ -67,6 +67,32 @@ body {
   outline-offset: 2px;
 }
 
+/*
+  One homepage moment: the glass stage settles into place.
+  Reduced motion keeps the final frame with no animation.
+*/
+.stage-settle {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes stage-settle {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .stage-settle {
+    animation: stage-settle 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -74,5 +100,11 @@ body {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .stage-settle {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
