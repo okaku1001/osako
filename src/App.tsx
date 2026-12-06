@@ -8,12 +8,6 @@ export default function App() {
     <Routes>
       <Route element={<SiteShell />}>
         <Route index element={<HomePage />} />
-        <Route path="articles" element={<NotFoundPage />} />
-        <Route path="articles/*" element={<NotFoundPage />} />
-        <Route path="shorts" element={<NotFoundPage />} />
-        <Route path="shorts/*" element={<NotFoundPage />} />
-        <Route path="about" element={<NotFoundPage />} />
-        <Route path="sites" element={<NotFoundPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
