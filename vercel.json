@@ -1,5 +1,9 @@
 {
-  "rewrites": [
-    { "source": "/((?!llms\\.txt|index\\.md|avatar\\.jpg|favicon\\.svg|icons\\.svg|assets/).*)", "destination": "/index.html" }
+  "routes": [
+    { "src": "^/articles\\.md$", "status": 404 },
+    { "src": "^/shorts\\.md$", "status": 404 },
+    { "src": "^/md(?:/.*)?$", "status": 404 },
+    { "handle": "filesystem" },
+    { "src": "^/(?!assets/).*$", "dest": "/index.html" }
   ]
 }
