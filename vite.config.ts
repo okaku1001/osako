@@ -38,7 +38,10 @@ function refuseRetiredMirrors(): Plugin {
   }
 }
 
+const base = process.env.BASE_PATH || '/'
+
 export default defineConfig({
+  base,
   plugins: [react(), tailwindcss(), refuseRetiredMirrors()],
   resolve: {
     alias: {

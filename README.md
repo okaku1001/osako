@@ -2,6 +2,9 @@
 
 Personal homepage for **osako** — Liquid Glass stage, short identity, outbound site links.
 
+- Site: https://okaku1001.github.io/osako/
+- Also on Vercel: https://osako-delta.vercel.app/
+
 ## Local
 
 ```bash

@@ -32,7 +32,7 @@ export function HomePage() {
             {/* Avatar as circular mark on the stage */}
             <GlassCard className="rounded-full p-2 shadow-[0_20px_50px_rgb(17_24_39/0.08)] !rounded-full">
               <img
-                src="/avatar.jpg"
+                src={`${import.meta.env.BASE_URL}avatar.jpg`}
                 alt="osako"
                 width={168}
                 height={168}
