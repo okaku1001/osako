@@ -58,6 +58,15 @@ body {
   mask-image: radial-gradient(ellipse 68% 62% at 50% 46%, #000 18%, transparent 78%);
 }
 
+/*
+  Liquid Glass sets box-shadow:none !important on [data-glass-ready],
+  so Tailwind focus rings never show. Use outline for keyboard focus.
+*/
+[data-glass-host]:focus-visible {
+  outline: 2px solid #3291ff !important;
+  outline-offset: 2px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

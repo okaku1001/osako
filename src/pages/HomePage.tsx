@@ -1,8 +1,13 @@
+import { useEffect } from 'react'
 import { GlassButton, GlassCard } from '@/components/liquid-glass'
 import { catalog } from '@/data/catalog'
 
 export function HomePage() {
   const [pipeline, learning] = catalog.sites
+
+  useEffect(() => {
+    document.title = 'osako'
+  }, [])
 
   return (
     <div className="space-y-7 sm:space-y-9">
@@ -30,12 +35,12 @@ export function HomePage() {
           </div>
 
           <div className="relative z-10 flex min-h-[30rem] flex-col items-center justify-center gap-9 px-5 py-16 sm:min-h-[34rem] sm:gap-11 sm:px-8 sm:py-[4.5rem]">
-            <GlassCard className="rounded-full p-[0.55rem] shadow-[0_18px_48px_rgb(17_24_39/0.07)] !rounded-full">
+            <GlassCard className="rounded-full p-2 shadow-[0_18px_48px_rgb(17_24_39/0.07)] !rounded-full">
               <img
                 src={`${import.meta.env.BASE_URL}avatar.jpg`}
                 alt="osako"
-                width={168}
-                height={168}
+                width={164}
+                height={164}
                 className="size-[8.75rem] rounded-full object-cover sm:size-[10.25rem]"
                 decoding="async"
               />
@@ -44,20 +49,35 @@ export function HomePage() {
             {/* Works first, writing apart — spacing only, no visible section titles */}
             <div className="flex w-full max-w-3xl flex-col items-center gap-4 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-7 sm:gap-y-3">
               <div role="group" aria-label="作品" className="flex flex-wrap items-center justify-center gap-2">
-                <GlassButton size="lg" material="tinted" className="bg-ink font-medium text-white" asChild>
-                  <a href={pipeline.url} target="_blank" rel="noreferrer">
+                <GlassButton size="lg" material="tinted" className="bg-ink !font-medium text-white" asChild>
+                  <a
+                    href={pipeline.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${pipeline.name}（新窗口）`}
+                  >
                     {pipeline.name}
                   </a>
                 </GlassButton>
-                <GlassButton size="lg" className="font-medium" asChild>
-                  <a href={learning.url} target="_blank" rel="noreferrer">
+                <GlassButton size="lg" className="!font-medium" asChild>
+                  <a
+                    href={learning.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${learning.name}（新窗口）`}
+                  >
                     {learning.name}
                   </a>
                 </GlassButton>
               </div>
               <div role="group" aria-label="写作" className="flex items-center justify-center">
-                <GlassButton size="lg" material="tinted" className="bg-vial font-medium text-white" asChild>
-                  <a href={catalog.author.xueqiu.url} target="_blank" rel="noreferrer">
+                <GlassButton size="lg" material="tinted" className="bg-vial !font-medium text-white" asChild>
+                  <a
+                    href={catalog.author.xueqiu.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`雪球 · ${catalog.author.xueqiu.handle}（新窗口）`}
+                  >
                     雪球 · {catalog.author.xueqiu.handle}
                   </a>
                 </GlassButton>

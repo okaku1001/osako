@@ -1,7 +1,15 @@
+import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { GlassButton } from '@/components/liquid-glass'
 
 export function NotFoundPage() {
+  useEffect(() => {
+    document.title = '没有这个页面 · osako'
+    return () => {
+      document.title = 'osako'
+    }
+  }, [])
+
   return (
     <section
       aria-label="空状态"
@@ -23,7 +31,7 @@ export function NotFoundPage() {
           </h1>
           <p className="zh-empty mx-auto mt-3 max-w-[18rem]">链接可能写错了，或页面已经换了地方。</p>
           <div className="mt-8">
-            <GlassButton size="lg" material="tinted" className="bg-ink font-medium text-white" asChild>
+            <GlassButton size="lg" material="tinted" className="bg-ink !font-medium text-white" asChild>
               <Link to="/">回首页</Link>
             </GlassButton>
           </div>
