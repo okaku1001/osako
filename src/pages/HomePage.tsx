@@ -2,6 +2,8 @@ import { GlassButton, GlassCard } from '@/components/liquid-glass'
 import { catalog } from '@/data/catalog'
 
 export function HomePage() {
+  const [pipeline, learning] = catalog.sites
+
   return (
     <div className="space-y-8">
       <header className="mx-auto max-w-2xl text-center">
@@ -41,22 +43,27 @@ export function HomePage() {
               />
             </GlassCard>
 
-            <div className="flex flex-wrap items-center justify-center gap-2">
-              <GlassButton size="lg" material="tinted" className="bg-ink text-white" asChild>
-                <a href={catalog.sites[0].url} target="_blank" rel="noreferrer">
-                  管线动态
-                </a>
-              </GlassButton>
-              <GlassButton size="lg" asChild>
-                <a href={catalog.sites[1].url} target="_blank" rel="noreferrer">
-                  纳瓦尔与 Dan Koe
-                </a>
-              </GlassButton>
-              <GlassButton size="lg" material="tinted" className="bg-vial text-white" asChild>
-                <a href={catalog.author.xueqiu.url} target="_blank" rel="noreferrer">
-                  雪球 · {catalog.author.xueqiu.handle}
-                </a>
-              </GlassButton>
+            {/* Works first, writing outbound apart — group gaps ≥ 2× in-group (Liquid Glass layout) */}
+            <div className="flex flex-col items-center gap-4 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-6 sm:gap-y-3">
+              <div role="group" aria-label="作品" className="flex flex-wrap items-center justify-center gap-2">
+                <GlassButton size="lg" material="tinted" className="bg-ink text-white" asChild>
+                  <a href={pipeline.url} target="_blank" rel="noreferrer">
+                    {pipeline.name}
+                  </a>
+                </GlassButton>
+                <GlassButton size="lg" asChild>
+                  <a href={learning.url} target="_blank" rel="noreferrer">
+                    {learning.name}
+                  </a>
+                </GlassButton>
+              </div>
+              <div role="group" aria-label="写作" className="flex items-center justify-center">
+                <GlassButton size="lg" material="tinted" className="bg-vial text-white" asChild>
+                  <a href={catalog.author.xueqiu.url} target="_blank" rel="noreferrer">
+                    雪球 · {catalog.author.xueqiu.handle}
+                  </a>
+                </GlassButton>
+              </div>
             </div>
           </div>
         </div>

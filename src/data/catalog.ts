@@ -11,10 +11,12 @@ export const catalog = {
     {
       name: '管线动态',
       url: 'https://okaku1001.github.io/io2-adc-tracker/',
+      summary: '生物医药管线与临床动态公开站',
     },
     {
       name: '纳瓦尔与 Dan Koe',
       url: 'https://okaku1001.github.io/dankoe-zh/',
+      summary: '公开学习与译本站',
     },
   ],
 }
